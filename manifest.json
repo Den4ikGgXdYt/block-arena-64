@@ -12,13 +12,13 @@
     {
       "src": "35ec0063-5070-434b-9414-e2a9b8950672.webp",
       "sizes": "512x512",
-      "type": "image/webp",
+      "type": "image/png",
       "purpose": "any"
     },
     {
       "src": "35ec0063-5070-434b-9414-e2a9b8950672.webp",
       "sizes": "192x192",
-      "type": "image/webp",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
