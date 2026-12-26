@@ -11,6 +11,13 @@
     #leaveLobby{background:#546e7a;padding:7px 9px;font-size:12px}#onlineCount{display:none;color:#69f0ae}#mobileControls .mobile-column{display:contents}body.device-phone #mobileControls{inset:0;display:block!important;pointer-events:none}body.device-phone #mobileControls .action{position:fixed;z-index:4;width:clamp(52px,15vw,68px);height:clamp(52px,15vw,68px);border-radius:12px;background:#182a3de8;border:2px solid #ffffffa0;font-size:23px;pointer-events:auto}body.device-phone #mobileControls .action.small{width:clamp(52px,15vw,68px);height:clamp(52px,15vw,68px)}body.device-phone #jump{right:7vw;bottom:21vh}body.device-phone #autoJump{right:7vw;bottom:30vh;background:#2196f3}body.device-phone #autoJump.active{background:#2e7d32;border-color:#b9f6ca}body.device-phone #crouchButton{right:7vw;bottom:8vh}body.device-phone #use{right:37vw;bottom:20vh}body.device-phone #hit{right:20vw;bottom:20vh}@media (orientation:landscape) and (max-width:900px),(orientation:landscape) and (pointer:coarse){body.device-phone #use,body.device-phone #hit{bottom:50vh}}body.device-phone #stick{left:7vw;bottom:7vh;width:clamp(96px,20vw,132px);height:clamp(96px,20vw,132px)}body.device-phone #knob{left:50%;top:50%;transform:translate(-50%,-50%)}body.device-phone #hotbar{bottom:calc(8px + env(safe-area-inset-bottom))}body.device-phone #stats{bottom:calc(78px + env(safe-area-inset-bottom))}body.device-phone #chat{bottom:calc(8px + env(safe-area-inset-bottom));width:min(220px,48vw)}body.device-phone .voice-controls{bottom:calc(8px + env(safe-area-inset-bottom))}body.device-phone #game{touch-action:none}
     .storm-icon{display:inline-block;margin-left:5px;color:#ffe066;text-shadow:0 0 8px #fff176;font-size:.82em;vertical-align:middle}#hptext .storm-icon{position:static;margin-left:4px}
   </style>
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1e88e5" />
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
 </head>
 <body>
   <canvas id="game"></canvas><div class="cross">+</div><div class="toast" id="toast"></div>
